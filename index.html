@@ -13,132 +13,134 @@ html{scroll-behavior:smooth}
 :root{--gold:#f5bd32;--light:#ffe39a;--bg:#080808}
 body{background:var(--bg);color:white;font-family:Arial,sans-serif}
 a{text-decoration:none;color:inherit}
+
 nav{
- position:sticky;top:0;z-index:99;
- display:flex;align-items:center;justify-content:space-between;
- padding:13px 5%;background:#090909;
- border-bottom:1px solid #73551b;
+position:sticky;top:0;z-index:99;
+display:flex;align-items:center;justify-content:space-between;
+padding:13px 5%;background:#090909;
+border-bottom:1px solid #73551b
 }
 .brand{display:flex;align-items:center;gap:12px}
 .logo{
- width:55px;height:55px;border:2px solid var(--gold);
- border-radius:50%;display:grid;place-items:center;
- color:var(--gold);font-size:23px;font-weight:bold;
- box-shadow:0 0 15px #f5bd3244;
+width:55px;height:55px;border:2px solid var(--gold);
+border-radius:50%;display:grid;place-items:center;
+color:var(--gold);font-size:23px;font-weight:bold
 }
 .brand strong{font-size:19px;letter-spacing:1px}
 .brand small{display:block;color:var(--light);margin-top:4px}
 .menu-btn{
- background:none;border:1px solid var(--gold);
- color:var(--gold);font-size:23px;padding:7px 12px;
- border-radius:7px;cursor:pointer;
+background:none;border:1px solid var(--gold);
+color:var(--gold);font-size:23px;padding:7px 12px;
+border-radius:7px;cursor:pointer
 }
 .menu{
- display:none;position:absolute;right:5%;top:75px;
- background:#17130b;border:1px solid var(--gold);
- border-radius:10px;padding:10px;min-width:190px;
+display:none;position:absolute;right:5%;top:75px;
+background:#17130b;border:1px solid var(--gold);
+border-radius:10px;padding:10px;min-width:190px
 }
 .menu.open{display:block}
 .menu a{display:block;padding:12px;border-bottom:1px solid #333}
-.menu a:hover{color:var(--gold)}
 .youtube-btn{
- border:1px solid var(--gold);border-radius:25px;
- padding:11px 18px;color:var(--light);font-weight:bold;
+border:1px solid var(--gold);border-radius:25px;
+padding:11px 18px;color:var(--light);font-weight:bold
 }
+
 .hero{
- min-height:390px;padding:65px 7%;
- display:flex;align-items:center;justify-content:space-between;
- gap:30px;overflow:hidden;
- background:radial-gradient(ellipse at 80% 40%,#76501a 0,#251a0c 30%,#080808 72%);
- border-bottom:1px solid #88631c;
+min-height:390px;padding:65px 7%;
+display:flex;align-items:center;justify-content:space-between;
+gap:30px;overflow:hidden;
+background:radial-gradient(ellipse at 80% 40%,#76501a 0,#251a0c 30%,#080808 72%);
+border-bottom:1px solid #88631c
 }
 .hero-copy{max-width:650px}
-.hero h1{
- font-size:clamp(38px,7vw,76px);
- color:var(--light);letter-spacing:1px;
-}
+.hero h1{font-size:clamp(38px,7vw,76px);color:var(--light)}
 .hero h1 span{color:var(--gold)}
 .hero p{margin-top:15px;color:#ddd;line-height:1.7}
 .hero .tagline{color:var(--light);font-size:18px}
 .hero-logo{
- flex-shrink:0;width:230px;height:230px;
- display:grid;place-items:center;border-radius:50%;
- border:4px solid var(--gold);color:var(--light);
- font-size:75px;font-weight:bold;
- background:radial-gradient(circle,#493313,#080808 70%);
- box-shadow:0 0 45px #f5bd3266;
+flex-shrink:0;width:230px;height:230px;
+display:grid;place-items:center;border-radius:50%;
+border:4px solid var(--gold);color:var(--light);
+font-size:75px;font-weight:bold;
+background:radial-gradient(circle,#493313,#080808 70%);
+box-shadow:0 0 45px #f5bd3266
 }
 .btn{
- display:inline-block;margin-top:22px;
- background:linear-gradient(120deg,#ffe39a,#d99a16);
- color:#111;padding:13px 23px;border-radius:25px;
- font-weight:bold;
+display:inline-block;margin-top:22px;
+background:linear-gradient(120deg,#ffe39a,#d99a16);
+color:#111;padding:13px 23px;border-radius:25px;font-weight:bold
 }
+
 main{max-width:1250px;margin:auto;padding:15px}
 .panel{
- background:linear-gradient(145deg,#191919,#0c0c0c);
- border:1px solid #72551e;border-radius:17px;
- padding:23px;margin:12px 0;
- box-shadow:0 8px 24px #0008;
+background:linear-gradient(145deg,#191919,#0c0c0c);
+border:1px solid #72551e;border-radius:17px;
+padding:23px;margin:12px 0;box-shadow:0 8px 24px #0008
 }
 h2{color:var(--gold);font-size:22px;margin-bottom:17px}
 p{color:#ccc;line-height:1.7}
-.top-grid{
- display:grid;grid-template-columns:1fr 2.5fr;gap:12px;
-}
+.top-grid{display:grid;grid-template-columns:1fr 2.5fr;gap:12px}
 .music-layout{
- display:grid;grid-template-columns:140px 1fr 1fr;
- gap:20px;align-items:center;
+display:grid;grid-template-columns:140px 1fr 1fr;
+gap:20px;align-items:center
 }
 .cover{
- width:140px;height:140px;border:2px solid var(--gold);
- border-radius:12px;display:grid;place-items:center;
- text-align:center;
- background:linear-gradient(145deg,#642b36,#e09b34,#24110c);
- color:white;font-size:27px;font-weight:bold;
+width:140px;height:140px;border:2px solid var(--gold);
+border-radius:12px;display:grid;place-items:center;
+text-align:center;background:linear-gradient(145deg,#642b36,#e09b34,#24110c);
+color:white;font-size:27px;font-weight:bold
 }
 .song-title{font-size:27px;color:var(--gold);margin-bottom:8px}
 audio{width:100%;margin-top:15px}
 .track{
- width:100%;display:block;text-align:left;
- background:#111;color:white;border:1px solid #393126;
- border-radius:7px;padding:12px;margin:5px 0;
- cursor:pointer;
+width:100%;display:block;text-align:left;background:#111;color:white;
+border:1px solid #393126;border-radius:7px;padding:12px;margin:5px 0
 }
-.track.active{background:#dba51f;color:#111;font-weight:bold}
-.grid{
- display:grid;grid-template-columns:repeat(3,1fr);gap:13px;
-}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
 .tile{
- min-height:110px;border:1px solid #72551e;
- border-radius:10px;background:linear-gradient(145deg,#332312,#111);
- display:grid;place-items:center;text-align:center;
- color:var(--light);padding:15px;
+min-height:110px;border:1px solid #72551e;border-radius:10px;
+background:linear-gradient(145deg,#332312,#111);
+display:grid;place-items:center;text-align:center;color:var(--light);padding:15px
 }
-.video{
- background:#111;border:1px solid #72551e;
- border-radius:10px;padding:8px;
-}
+.video{background:#111;border:1px solid #72551e;border-radius:10px;padding:8px}
 iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:7px}
-.two-col{
- display:grid;grid-template-columns:1fr 1fr;gap:12px;
-}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .counter{font-size:40px;color:var(--gold);font-weight:bold;margin:12px}
-.social{display:inline-block;margin:10px;padding:12px 18px;
- border:1px solid var(--gold);border-radius:25px;color:var(--light)}
-footer{
- text-align:center;padding:30px 15px;
- border-top:1px solid #72551e;color:#aaa;
+.social{
+display:inline-block;margin:10px;padding:12px 18px;
+border:1px solid var(--gold);border-radius:25px;color:var(--light)
 }
+
+/* MOVIES */
+.movie-card{
+max-width:350px;margin:auto;text-align:center;
+background:#111;border:1px solid var(--gold);
+border-radius:14px;padding:22px
+}
+.movie-poster{
+height:190px;display:grid;place-items:center;font-size:75px;
+background:linear-gradient(145deg,#493313,#111);
+border-radius:10px;border:1px solid #72551e
+}
+.movie-card h3{color:var(--light);font-size:21px;margin-top:17px}
+.movie-card p{margin-top:8px}
+.movie-btn{
+display:inline-block;margin-top:18px;padding:13px 25px;
+background:linear-gradient(120deg,#ffe39a,#d99a16);
+color:#111;font-weight:bold;border-radius:25px
+}
+
+footer{text-align:center;padding:30px 15px;border-top:1px solid #72551e;color:#aaa}
+
 @media(max-width:750px){
- .brand strong{font-size:14px}
- .youtube-btn{display:none}
- .hero{min-height:350px;text-align:center;justify-content:center}
- .hero-logo{display:none}
- .top-grid,.music-layout,.two-col{grid-template-columns:1fr}
- .cover{margin:auto}
- .grid{grid-template-columns:1fr}
- .panel{padding:20px 15px}
+.brand strong{font-size:14px}
+.youtube-btn{display:none}
+.hero{min-height:350px;text-align:center;justify-content:center}
+.hero-logo{display:none}
+.top-grid,.music-layout,.two-col{grid-template-columns:1fr}
+.cover{margin:auto}
+.grid{grid-template-columns:1fr}
+.panel{padding:20px 15px}
 }
 </style>
 </head>
@@ -146,111 +148,123 @@ footer{
 <body>
 
 <nav>
- <div class="brand">
-  <div class="logo">AM</div>
-  <div><strong>AKASH MONDAL</strong><small>OFFICIAL WEBSITE</small></div>
- </div>
+<div class="brand">
+<div class="logo">AM</div>
+<div><strong>AKASH MONDAL</strong><small>OFFICIAL WEBSITE</small></div>
+</div>
 
- <a class="youtube-btn" href="https://youtube.com/@BolpurifyRecords" target="_blank">▶ YouTube</a>
- <button class="menu-btn" id="menuBtn">☰</button>
+<a class="youtube-btn" href="https://youtube.com/@BolpurifyRecords" target="_blank" rel="noopener">▶ YouTube</a>
+<button class="menu-btn" id="menuBtn" aria-expanded="false">☰</button>
 
- <div class="menu" id="menu">
-  <a href="#home">⌂ HOME</a>
-  <a href="#about">ABOUT</a>
-  <a href="#gallery">GALLERY</a>
-  <a href="#music">MUSIC</a>
-  <a href="#videos">VIDEOS</a>
-  <a href="#contact">CONTACT</a>
- </div>
+<div class="menu" id="menu">
+<a href="#home">⌂ HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#gallery">GALLERY</a>
+<a href="#music">MUSIC</a>
+<a href="#videos">VIDEOS</a>
+<a href="#movies">MOVIES</a>
+<a href="#contact">CONTACT</a>
+</div>
 </nav>
 
 <header class="hero" id="home">
- <div class="hero-copy">
-  <h1>Akash <span>Mondal</span></h1>
-  <p class="tagline">YouTube Creator | Bolpurify Records</p>
-  <p>Music • Creativity • Entertainment</p>
-  <a class="btn" href="#about">EXPLORE MORE →</a>
- </div>
- <div class="hero-logo">AM</div>
+<div class="hero-copy">
+<h1>Akash <span>Mondal</span></h1>
+<p class="tagline">YouTube Creator | Bolpurify Records</p>
+<p>Music • Creativity • Entertainment</p>
+<a class="btn" href="#about">EXPLORE MORE →</a>
+</div>
+<div class="hero-logo">AM</div>
 </header>
 
 <main>
 
 <div class="top-grid">
+<section class="panel" id="about">
+<h2>♟ ABOUT ME</h2>
+<p>Hello! I am Akash Mondal, a YouTube Creator associated with Bolpurify Records.</p>
+<a class="btn" href="https://youtube.com/@BolpurifyRecords">KNOW MORE →</a>
+</section>
 
- <section class="panel" id="about">
-  <h2>♟ ABOUT ME</h2>
-  <p>Hello! I am Akash Mondal, a YouTube Creator associated with Bolpurify Records.</p>
-  <a class="btn" href="https://youtube.com/@BolpurifyRecords">KNOW MORE →</a>
- </section>
-
- <section class="panel" id="music">
-  <h2>♫ MY MUSIC</h2>
-  <div class="music-layout">
-   <div class="cover">♪<br>JHUMKE</div>
-
-   <div>
-    <div class="song-title">JHUMKE</div>
-    <p>Bolpurify Records</p>
-    <audio controls preload="metadata">
-     <source src="./JHUMKE%20%E0%A4%9D%E0%A5%81%E0%A4%AE%E0%A4%95%E0%A5%87%20-%20Ank%20Audio%20Official%20Music%20Audio.mp3" type="audio/mpeg">
-    </audio>
-   </div>
-
-   <div>
-    <button class="track active" type="button">▶ JHUMKE</button>
-    <p style="font-size:12px">More songs coming soon...</p>
-   </div>
-  </div>
- </section>
-
+<section class="panel" id="music">
+<h2>♫ MY MUSIC</h2>
+<div class="music-layout">
+<div class="cover">♪<br>JHUMKE</div>
+<div>
+<div class="song-title">JHUMKE</div>
+<p>Bolpurify Records</p>
+<audio controls preload="metadata">
+<source src="./JHUMKE%20%E0%A4%9D%E0%A5%81%E0%A4%AE%E0%A4%95%E0%A5%87%20-%20Ank%20Audio%20Official%20Music%20Audio.mp3" type="audio/mpeg">
+</audio>
+</div>
+<div>
+<button class="track" type="button">▶ JHUMKE</button>
+<p style="font-size:12px">More songs coming soon...</p>
+</div>
+</div>
+</section>
 </div>
 
 <section class="panel" id="gallery">
- <h2>▣ PHOTO GALLERY</h2>
- <div class="grid">
-  <div class="tile">PHOTO 01<br>Coming Soon</div>
-  <div class="tile">PHOTO 02<br>Coming Soon</div>
-  <div class="tile">PHOTO 03<br>Coming Soon</div>
- </div>
+<h2>▣ PHOTO GALLERY</h2>
+<div class="grid">
+<div class="tile">PHOTO 01<br>Coming Soon</div>
+<div class="tile">PHOTO 02<br>Coming Soon</div>
+<div class="tile">PHOTO 03<br>Coming Soon</div>
+</div>
 </section>
 
 <section class="panel" id="videos">
- <h2>▶ MY YOUTUBE VIDEOS</h2>
- <div class="grid">
-  <div class="video">
-   <iframe src="https://www.youtube-nocookie.com/embed/fyoQq7YNwGA" title="Video 1" loading="lazy" allowfullscreen></iframe>
-  </div>
-  <div class="video">
-   <iframe src="https://www.youtube-nocookie.com/embed/Zixln0k2L5Q" title="Video 2" loading="lazy" allowfullscreen></iframe>
-  </div>
-  <div class="video">
-   <iframe src="https://www.youtube-nocookie.com/embed/qnVy_NYYjGk" title="Video 3" loading="lazy" allowfullscreen></iframe>
-  </div>
- </div>
+<h2>▶ MY YOUTUBE VIDEOS</h2>
+<div class="grid">
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/fyoQq7YNwGA" title="Video 1" loading="lazy" allowfullscreen></iframe>
+</div>
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/Zixln0k2L5Q" title="Video 2" loading="lazy" allowfullscreen></iframe>
+</div>
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/qnVy_NYYjGk" title="Video 3" loading="lazy" allowfullscreen></iframe>
+</div>
+</div>
+</section>
+
+<section class="panel" id="movies">
+<h2>🎬 MOVIES</h2>
+<div class="movie-card">
+<div class="movie-poster">🎬</div>
+<h3>Featured Movie</h3>
+<p>Watch Movie Online</p>
+<a class="movie-btn"
+href="https://hdplay4u.tv/watch/tt27988879"
+target="_blank"
+rel="noopener noreferrer">
+WATCH MOVIE →
+</a>
+</div>
 </section>
 
 <div class="two-col">
- <section class="panel">
-  <h2>▥ WEBSITE VISITORS</h2>
-  <p>Total Visitors</p>
-  <div class="counter" id="visitorCount">Loading...</div>
-  <p>Thank you for visiting!</p>
- </section>
+<section class="panel">
+<h2>▥ WEBSITE VISITORS</h2>
+<p>Total Visitors</p>
+<div class="counter" id="visitorCount">Loading...</div>
+<p>Thank you for visiting!</p>
+</section>
 
- <section class="panel" id="contact">
-  <h2>✉ CONTACT & SOCIAL</h2>
-  <p>Follow me on YouTube</p>
-  <a class="social" href="https://youtube.com/@BolpurifyRecords" target="_blank">▶ YouTube</a>
- </section>
+<section class="panel" id="contact">
+<h2>✉ CONTACT & SOCIAL</h2>
+<p>Follow me on YouTube</p>
+<a class="social" href="https://youtube.com/@BolpurifyRecords" target="_blank" rel="noopener">▶ YouTube</a>
+</section>
 </div>
 
 </main>
 
 <footer>
- <p>© 2026 Akash Mondal. All Rights Reserved.</p>
- <p style="color:#f5bd32;margin-top:8px">AKASH MONDAL OFFICIAL</p>
- <p>Keep Supporting ❤️</p>
+<p>© 2026 Akash Mondal. All Rights Reserved.</p>
+<p style="color:#f5bd32;margin-top:8px">AKASH MONDAL OFFICIAL</p>
+<p>Keep Supporting ❤️</p>
 </footer>
 
 <script>
@@ -258,29 +272,29 @@ const btn=document.getElementById("menuBtn");
 const menu=document.getElementById("menu");
 
 btn.addEventListener("click",()=>{
- const opened=menu.classList.toggle("open");
- btn.textContent=opened?"✕":"☰";
- btn.setAttribute("aria-expanded",opened);
+const opened=menu.classList.toggle("open");
+btn.textContent=opened?"✕":"☰";
+btn.setAttribute("aria-expanded",opened);
 });
 
 menu.querySelectorAll("a").forEach(link=>{
- link.addEventListener("click",()=>{
-  menu.classList.remove("open");
-  btn.textContent="☰";
-  btn.setAttribute("aria-expanded","false");
- });
+link.addEventListener("click",()=>{
+menu.classList.remove("open");
+btn.textContent="☰";
+btn.setAttribute("aria-expanded","false");
+});
 });
 
 async function loadVisitorCount(){
- const display=document.getElementById("visitorCount");
- try{
-  const response=await fetch("https://api.counterapi.dev/v1/akashmondal-official/visits/up");
-  if(!response.ok)throw new Error();
-  const data=await response.json();
-  display.textContent=Number(data.count).toLocaleString("en-IN");
- }catch(error){
-  display.textContent="Unavailable";
- }
+const display=document.getElementById("visitorCount");
+try{
+const response=await fetch("https://api.counterapi.dev/v1/akashmondal-official/visits/up");
+if(!response.ok)throw new Error();
+const data=await response.json();
+display.textContent=Number(data.count).toLocaleString("en-IN");
+}catch(error){
+display.textContent="Unavailable";
+}
 }
 loadVisitorCount();
 </script>
