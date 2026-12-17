@@ -111,27 +111,59 @@ display:inline-block;margin:10px;padding:12px 18px;
 border:1px solid var(--gold);border-radius:25px;color:var(--light)
 }
 
-/* MOVIES */
+/* MOVIE WEBSITE */
+.movie-search{
+width:100%;padding:14px;margin:8px 0 17px;
+background:#111;color:white;border:1px solid #72551e;
+border-radius:9px;font-size:16px;outline:none
+}
+.movie-categories{
+display:flex;gap:9px;flex-wrap:wrap;margin-bottom:20px
+}
+.movie-categories button{
+padding:10px 17px;border:1px solid #a47a27;
+border-radius:22px;background:#17130b;color:#ffe39a;
+cursor:pointer
+}
+.movie-categories button.active{
+background:#e8bd65;color:#111
+}
+.movie-grid{
+display:grid;grid-template-columns:repeat(4,1fr);gap:15px
+}
 .movie-card{
-max-width:350px;margin:auto;text-align:center;
-background:#111;border:1px solid var(--gold);
-border-radius:14px;padding:22px
+background:#111;border:1px solid #72551e;
+border-radius:12px;overflow:hidden;text-align:center;
+transition:.25s
 }
+.movie-card:hover{transform:translateY(-5px);border-color:#ffe39a}
 .movie-poster{
-height:190px;display:grid;place-items:center;font-size:75px;
-background:linear-gradient(145deg,#493313,#111);
-border-radius:10px;border:1px solid #72551e
+height:220px;display:flex;align-items:center;
+justify-content:center;text-align:center;padding:15px;
+font-size:27px;font-weight:bold;color:#ffe39a;
+letter-spacing:2px;text-shadow:0 2px 8px #000;
+background:radial-gradient(circle at top,#79511e,#17100a 65%,#050505)
 }
-.movie-card h3{color:var(--light);font-size:21px;margin-top:17px}
-.movie-card p{margin-top:8px}
+.movie-card:nth-child(2n) .movie-poster{
+background:radial-gradient(circle at top,#343d63,#111 65%,#050505)
+}
+.movie-card:nth-child(3n) .movie-poster{
+background:radial-gradient(circle at top,#733c32,#17100a 65%,#050505)
+}
+.movie-card h3{color:#ffe39a;margin:13px 5px 7px;font-size:17px}
+.movie-card p{font-size:13px;margin-bottom:12px}
 .movie-btn{
-display:inline-block;margin-top:18px;padding:13px 25px;
+display:inline-block;margin:0 5px 15px;padding:10px 15px;
 background:linear-gradient(120deg,#ffe39a,#d99a16);
-color:#111;font-weight:bold;border-radius:25px
+color:#111;font-weight:bold;border-radius:22px;font-size:12px
 }
+.movie-note{font-size:12px;color:#999;margin-top:18px;text-align:center}
 
 footer{text-align:center;padding:30px 15px;border-top:1px solid #72551e;color:#aaa}
 
+@media(max-width:900px){
+.movie-grid{grid-template-columns:repeat(3,1fr)}
+}
 @media(max-width:750px){
 .brand strong{font-size:14px}
 .youtube-btn{display:none}
@@ -141,6 +173,8 @@ footer{text-align:center;padding:30px 15px;border-top:1px solid #72551e;color:#a
 .cover{margin:auto}
 .grid{grid-template-columns:1fr}
 .panel{padding:20px 15px}
+.movie-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+.movie-poster{height:190px;font-size:21px}
 }
 </style>
 </head>
@@ -152,10 +186,8 @@ footer{text-align:center;padding:30px 15px;border-top:1px solid #72551e;color:#a
 <div class="logo">AM</div>
 <div><strong>AKASH MONDAL</strong><small>OFFICIAL WEBSITE</small></div>
 </div>
-
 <a class="youtube-btn" href="https://youtube.com/@BolpurifyRecords" target="_blank" rel="noopener">▶ YouTube</a>
 <button class="menu-btn" id="menuBtn" aria-expanded="false">☰</button>
-
 <div class="menu" id="menu">
 <a href="#home">⌂ HOME</a>
 <a href="#about">ABOUT</a>
@@ -229,19 +261,82 @@ footer{text-align:center;padding:30px 15px;border-top:1px solid #72551e;color:#a
 </div>
 </section>
 
+<!-- MOVIES -->
 <section class="panel" id="movies">
-<h2>🎬 MOVIES</h2>
-<div class="movie-card">
-<div class="movie-poster">🎬</div>
-<h3>Featured Movie</h3>
-<p>Watch Movie Online</p>
-<a class="movie-btn"
-href="https://hdplay4u.tv/watch/tt27988879"
-target="_blank"
-rel="noopener noreferrer">
-WATCH MOVIE →
-</a>
+<h2>🎬 AKASH MOVIES</h2>
+<p>Search your favourite movies and watch official trailers.</p>
+
+<input class="movie-search" id="movieSearch"
+type="search" placeholder="🔍 Search Movies...">
+
+<div class="movie-categories">
+<button class="active" data-category="all">All Movies</button>
+<button data-category="bollywood">Bollywood</button>
+<button data-category="south">South</button>
+<button data-category="hollywood">Hollywood</button>
 </div>
+
+<div class="movie-grid" id="movieGrid">
+
+<div class="movie-card" data-category="south" data-name="pushpa 2">
+<div class="movie-poster">PUSHPA 2</div>
+<h3>Pushpa 2</h3>
+<p>South Indian Movie</p>
+<a class="movie-btn" href="https://www.youtube.com/results?search_query=Pushpa+2+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ▶</a>
+</div>
+
+<div class="movie-card" data-category="south" data-name="kalki 2898 ad">
+<div class="movie-poster">KALKI 2898 AD</div>
+<h3>Kalki 2898 AD</h3>
+<p>South Indian Movie</p>
+<a class="movie-btn" href="https://www.youtube.com/results?search_query=Kalki+2898+AD+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ▶</a>
+</div>
+
+<div class="movie-card" data-category="bollywood" data-name="jawan">
+<div class="movie-poster">JAWAN</div>
+<h3>Jawan</h3>
+<p>Bollywood Movie</p>
+<a class="movie-btn" href="https://www.youtube.com/results?search_query=Jawan+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ▶</a>
+</div>
+
+<div class="movie-card" data-category="south" data-name="rrr">
+<div class="movie-poster">RRR</div>
+<h3>RRR</h3>
+<p>South Indian Movie</p>
+<a class="movie-btn" href="https://www.youtube.com/results?search_query=RRR+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ▶</a>
+</div>
+
+<div class="movie-card" data-category="bollywood" data-name="pathaan">
+<div class="movie-poster">PATHAAN</div>
+<h3>Pathaan</h3>
+<p>Bollywood Movie</p>
+<a class="movie-btn" href="https://www.youtube.com/results?search_query=Pathaan+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ▶</a>
+</div>
+
+<div class="movie-card" data-category="hollywood" data-name="avatar">
+<div class="movie-poster">AVATAR</div>
+<h3>Avatar</h3>
+<p>Hollywood Movie</p>
+<a class="movie-btn" href="https://www.youtube.com/results?search_query=Avatar+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ▶</a>
+</div>
+
+<div class="movie-card" data-category="hollywood" data-name="avengers endgame">
+<div class="movie-poster">AVENGERS</div>
+<h3>Avengers Endgame</h3>
+<p>Hollywood Movie</p>
+<a class="movie-btn" href="https://www.youtube.com/results?search_query=Avengers+Endgame+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ▶</a>
+</div>
+
+<div class="movie-card" data-category="bollywood" data-name="dangal">
+<div class="movie-poster">DANGAL</div>
+<h3>Dangal</h3>
+<p>Bollywood Movie</p>
+<a class="movie-btn" href="https://www.youtube.com/results?search_query=Dangal+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ▶</a>
+</div>
+
+</div>
+
+<p class="movie-note">Movie trailers link to YouTube search results. Full movies are available through their official streaming services.</p>
 </section>
 
 <div class="two-col">
@@ -282,6 +377,35 @@ link.addEventListener("click",()=>{
 menu.classList.remove("open");
 btn.textContent="☰";
 btn.setAttribute("aria-expanded","false");
+});
+});
+
+// MOVIE SEARCH
+const search=document.getElementById("movieSearch");
+const cards=[...document.querySelectorAll(".movie-card")];
+const categoryButtons=document.querySelectorAll(".movie-categories button");
+let selectedCategory="all";
+
+function filterMovies(){
+const query=search.value.toLowerCase().trim();
+
+cards.forEach(card=>{
+const name=card.dataset.name;
+const category=card.dataset.category;
+const matchesName=name.includes(query);
+const matchesCategory=selectedCategory==="all" || category===selectedCategory;
+card.style.display=matchesName && matchesCategory ? "" : "none";
+});
+}
+
+search.addEventListener("input",filterMovies);
+
+categoryButtons.forEach(button=>{
+button.addEventListener("click",()=>{
+categoryButtons.forEach(b=>b.classList.remove("active"));
+button.classList.add("active");
+selectedCategory=button.dataset.category;
+filterMovies();
 });
 });
 
