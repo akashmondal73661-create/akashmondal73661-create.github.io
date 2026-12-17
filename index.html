@@ -10,83 +10,82 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
- background:#090909;color:#fff;
- font-family:Arial,sans-serif;
- line-height:1.6;
-}
-:root{--gold:#d7b56d;--gold2:#f5dda0;--panel:#151515}
-header{
- min-height:90vh;padding:25px 7%;
- display:flex;flex-direction:column;
- align-items:center;justify-content:center;
- text-align:center;
- background:radial-gradient(ellipse at top,#302516 0%,#090909 65%);
-}
+:root{--gold:#d7b56d;--light:#f5dda0}
+body{background:#080808;color:white;font-family:Arial,sans-serif}
 nav{
- position:sticky;top:0;z-index:10;
- display:flex;justify-content:center;gap:24px;
- flex-wrap:wrap;padding:16px;
- background:#101010ee;border-bottom:1px solid #806536;
+ height:75px;padding:0 7%;display:flex;
+ justify-content:space-between;align-items:center;
+ background:#101010;border-bottom:1px solid #806536;
+ position:sticky;top:0;z-index:100;
 }
-nav a{color:#eee;text-decoration:none;font-size:13px}
-nav a:hover{color:var(--gold)}
-.profile{
- width:155px;height:155px;object-fit:cover;
- border-radius:50%;border:4px solid var(--gold);
- box-shadow:0 0 30px #d7b56d55;
+.logo{display:flex;align-items:center;gap:10px;color:var(--light)}
+.logo-mark{
+ width:43px;height:43px;border:2px solid var(--gold);
+ border-radius:50%;display:grid;place-items:center;
+ font-size:17px;font-weight:bold;
+ box-shadow:0 0 15px #d7b56d44;
+}
+.logo-name{font-weight:bold;letter-spacing:1px}
+.menu-btn{
+ background:none;border:1px solid var(--gold);
+ color:var(--gold);font-size:25px;
+ padding:5px 12px;border-radius:7px;cursor:pointer;
+}
+.menu{
+ display:none;position:absolute;top:74px;right:7%;
+ background:#171717;border:1px solid #806536;
+ border-radius:10px;padding:12px;min-width:190px;
+ box-shadow:0 10px 30px #000;
+}
+.menu.open{display:block}
+.menu a{
+ display:block;color:white;text-decoration:none;
+ padding:12px;border-bottom:1px solid #333;
+}
+.menu a:hover{color:var(--gold)}
+.hero{
+ min-height:85vh;display:flex;flex-direction:column;
+ align-items:center;justify-content:center;text-align:center;
+ padding:35px 20px;
+ background:radial-gradient(ellipse at center,#352817,#080808 70%);
+}
+.monogram{
+ width:145px;height:145px;border-radius:50%;
+ border:3px solid var(--gold);display:grid;
+ place-items:center;font-size:52px;font-weight:bold;
+ color:var(--light);box-shadow:0 0 45px #d7b56d55;
+ background:linear-gradient(145deg,#292016,#090909);
 }
 h1{
- color:var(--gold2);font-size:clamp(35px,7vw,65px);
- letter-spacing:3px;margin-top:24px;
+ font-size:clamp(36px,8vw,66px);
+ color:var(--light);letter-spacing:3px;margin-top:28px;
 }
-.tagline{color:#ccc;margin-top:8px}
-.gold{color:var(--gold)}
+.hero p{color:#ccc;margin-top:8px}
+.gold{color:var(--gold)!important}
 .btn{
- display:inline-block;padding:12px 24px;
- background:linear-gradient(135deg,#f5dda0,#b38a43);
- color:#111;text-decoration:none;
- border-radius:7px;font-weight:bold;margin:12px 5px;
+ display:inline-block;background:linear-gradient(135deg,#f5dda0,#b38a43);
+ color:#111;text-decoration:none;font-weight:bold;
+ padding:13px 24px;border-radius:7px;margin-top:20px;
 }
-main{max-width:1050px;margin:auto;padding:20px}
+main{max-width:1000px;margin:auto;padding:20px}
 section{
  background:linear-gradient(145deg,#191919,#101010);
- border:1px solid #70572f;border-radius:16px;
- padding:35px 22px;margin:28px 0;text-align:center;
+ border:1px solid #70572f;border-radius:15px;
+ padding:35px 20px;margin:28px 0;text-align:center;
 }
-h2{color:var(--gold);font-size:26px;margin-bottom:15px}
-p{color:#ccc}
-.gallery{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:16px;margin-top:22px;
-}
-.photo{
- width:100%;aspect-ratio:4/3;object-fit:cover;
- border-radius:10px;border:1px solid #806536;
-}
-.videos{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+h2{color:var(--gold);margin-bottom:15px;font-size:25px}
+p{color:#ccc;line-height:1.7}
+.grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
  gap:18px;margin-top:20px;
 }
-.video{
- background:#090909;padding:10px;
- border:1px solid #806536;border-radius:12px;
-}
+.video{padding:10px;background:#090909;border:1px solid #806536;border-radius:12px}
 iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}
 audio{width:100%;margin-top:18px}
-.counter{
- font-size:42px;font-weight:bold;color:var(--gold2);
- margin:12px 0;
-}
-.socials{display:flex;justify-content:center;flex-wrap:wrap}
-footer{
- text-align:center;padding:30px 15px;
- color:#999;border-top:1px solid #70572f;
-}
-@media(max-width:500px){
- nav{gap:13px}
- nav a{font-size:12px}
- section{padding:28px 15px}
+.counter{font-size:42px;color:var(--light);font-weight:bold;margin:12px}
+footer{text-align:center;padding:30px;color:#999;border-top:1px solid #70572f}
+@media(min-width:750px){
+ .menu{right:7%}
 }
 </style>
 </head>
@@ -94,113 +93,120 @@ footer{
 <body>
 
 <nav>
-<a href="#home">HOME</a>
-<a href="#about">ABOUT</a>
-<a href="#gallery">GALLERY</a>
-<a href="#music">MUSIC</a>
-<a href="#videos">VIDEOS</a>
-<a href="#contact">CONTACT</a>
+ <div class="logo">
+  <div class="logo-mark">AM</div>
+  <div class="logo-name">AKASH MONDAL</div>
+ </div>
+ <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+ <div class="menu" id="menu">
+  <a href="#home">⌂ HOME</a>
+  <a href="#about">ABOUT</a>
+  <a href="#gallery">GALLERY</a>
+  <a href="#music">MUSIC</a>
+  <a href="#videos">VIDEOS</a>
+  <a href="#contact">CONTACT</a>
+ </div>
 </nav>
 
-<header id="home">
-<img class="profile" src="profile.png" alt="Akash Mondal">
-<h1>AKASH MONDAL</h1>
-<p class="tagline">OFFICIAL WEBSITE</p>
-<p class="gold">YouTube Creator | Bolpurify Records</p>
-<a class="btn" href="#about">EXPLORE WEBSITE</a>
+<header class="hero" id="home">
+ <div class="monogram">AM</div>
+ <h1>AKASH MONDAL</h1>
+ <p>OFFICIAL WEBSITE</p>
+ <p class="gold">YouTube Creator | Bolpurify Records</p>
+ <a class="btn" href="#about">EXPLORE MORE</a>
 </header>
 
 <main>
 
 <section id="about">
-<h2>About Me</h2>
-<p>Hello! I am Akash Mondal, a YouTube Creator associated with Bolpurify Records.</p>
-<p>Welcome to my official website. Explore my music, videos and creative work.</p>
+ <h2>ABOUT ME</h2>
+ <p>Hello! I am Akash Mondal, a YouTube Creator associated with Bolpurify Records.</p>
+ <p>Welcome to my official website.</p>
 </section>
 
 <section>
-<h2>Bolpurify Records</h2>
-<p>Music • Creativity • Entertainment</p>
-<a class="btn" href="https://youtube.com/@BolpurifyRecords"
-target="_blank" rel="noopener">VISIT YOUTUBE CHANNEL</a>
+ <h2>BOLPURIFY RECORDS</h2>
+ <p>Music • Creativity • Entertainment</p>
+ <a class="btn" href="https://youtube.com/@BolpurifyRecords" target="_blank" rel="noopener">VISIT YOUTUBE</a>
 </section>
 
 <section id="gallery">
-<h2>Photo Gallery</h2>
-<p>My Photos & Memories</p>
-<div class="gallery">
-<img class="photo" src="photo1.jpg" alt="Gallery photo 1">
-<img class="photo" src="photo2.jpg" alt="Gallery photo 2">
-<img class="photo" src="photo3.jpg" alt="Gallery photo 3">
-</div>
+ <h2>PHOTO GALLERY</h2>
+ <p>Photos will be added soon.</p>
+ <div class="grid">
+  <p class="gold">Photo Gallery Coming Soon</p>
+ </div>
 </section>
 
 <section id="music">
-<h2>My Music</h2>
-<p>Listen to my music</p>
-<audio controls preload="metadata">
-<source src="song.mp3" type="audio/mpeg">
-Your browser does not support audio.
-</audio>
-<p style="font-size:12px;margin-top:10px">
-Add your music file as song.mp3 in the repository.
-</p>
+ <h2>MY MUSIC</h2>
+ <p>Listen to my music</p>
+ <audio controls preload="metadata">
+  <source src="song.mp3" type="audio/mpeg">
+ </audio>
+ <p>Add your song as song.mp3 in GitHub.</p>
 </section>
 
 <section id="videos">
-<h2>My YouTube Videos</h2>
-<p>Watch My Latest Music Videos</p>
-<div class="videos">
-
-<div class="video">
-<iframe src="https://www.youtube-nocookie.com/embed/fyoQq7YNwGA"
-title="Video 1" loading="lazy" allowfullscreen></iframe>
-</div>
-
-<div class="video">
-<iframe src="https://www.youtube-nocookie.com/embed/Zixln0k2L5Q"
-title="Video 2" loading="lazy" allowfullscreen></iframe>
-</div>
-
-<div class="video">
-<iframe src="https://www.youtube-nocookie.com/embed/qnVy_NYYjGk"
-title="Video 3" loading="lazy" allowfullscreen></iframe>
-</div>
-
-</div>
+ <h2>MY YOUTUBE VIDEOS</h2>
+ <div class="grid">
+  <div class="video">
+   <iframe src="https://www.youtube-nocookie.com/embed/fyoQq7YNwGA" title="Video 1" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <div class="video">
+   <iframe src="https://www.youtube-nocookie.com/embed/Zixln0k2L5Q" title="Video 2" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <div class="video">
+   <iframe src="https://www.youtube-nocookie.com/embed/qnVy_NYYjGk" title="Video 3" loading="lazy" allowfullscreen></iframe>
+  </div>
+ </div>
 </section>
 
 <section id="visitors">
-<h2>Website Visitors</h2>
-<p>Total Visitors</p>
-<div class="counter" id="visitorCount">Loading...</div>
-<p>Thank you for visiting my website!</p>
+ <h2>WEBSITE VISITORS</h2>
+ <p>Total Visitors</p>
+ <div class="counter" id="visitorCount">Loading...</div>
+ <p>Thank you for visiting!</p>
 </section>
 
 <section id="contact">
-<h2>Connect With Me</h2>
-<p>Follow Bolpurify Records on YouTube.</p>
-<div class="socials">
-<a class="btn" href="https://youtube.com/@BolpurifyRecords"
-target="_blank" rel="noopener">YouTube</a>
-</div>
+ <h2>CONTACT & SOCIAL</h2>
+ <p>Follow Bolpurify Records on YouTube.</p>
+ <a class="btn" href="https://youtube.com/@BolpurifyRecords" target="_blank" rel="noopener">YOUTUBE</a>
 </section>
 
 </main>
 
 <footer>
-<p>© 2026 Akash Mondal. All Rights Reserved.</p>
-<p class="gold">AKASH MONDAL OFFICIAL</p>
+ <p>© 2026 Akash Mondal. All Rights Reserved.</p>
+ <p class="gold">AKASH MONDAL OFFICIAL</p>
 </footer>
 
 <script>
+const btn=document.getElementById("menuBtn");
+const menu=document.getElementById("menu");
+
+btn.addEventListener("click",()=>{
+ const opened=menu.classList.toggle("open");
+ btn.setAttribute("aria-expanded",opened);
+ btn.textContent=opened?"✕":"☰";
+});
+
+menu.querySelectorAll("a").forEach(link=>{
+ link.addEventListener("click",()=>{
+  menu.classList.remove("open");
+  btn.textContent="☰";
+  btn.setAttribute("aria-expanded","false");
+ });
+});
+
 async function loadVisitorCount(){
  const display=document.getElementById("visitorCount");
  try{
   const response=await fetch(
    "https://api.counterapi.dev/v1/akashmondal-official/visits/up"
   );
-  if(!response.ok) throw new Error("Counter unavailable");
+  if(!response.ok)throw new Error();
   const data=await response.json();
   display.textContent=Number(data.count).toLocaleString("en-IN");
  }catch(error){
